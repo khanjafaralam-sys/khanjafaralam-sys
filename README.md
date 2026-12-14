@@ -23,23 +23,28 @@ I'm a B.Tech Robotics and Automation student at Symbiosis Institute of Technolog
 
 Built with Claude Code as a coding partner.
 
-## More projects
+## More projects, strongest first
 
-| Project | What it does | Built with |
-|---|---|---|
-| 🦾 **[ArmPi Gemini Commander](https://github.com/khanjafaralam-sys/xarm_gemini)** | Type "move the red block to the left bin" and the code finds the block by camera, works out the arm movement, and picks and places it | Python, Gemini, computer vision, inverse kinematics |
-| 🎬 **[Promo Finder](https://github.com/khanjafaralam-sys/kuku-promo-finder)** | Reads a drama screenplay and ranks the best 20 to 60 second clips to promote it | Python, Streamlit, optional LLM judge |
-| 💼 **[AI Interview Simulator](https://github.com/khanjafaralam-sys/ai-interview-simulator)** | Reads a web page about a company, then interviews you in the style of its hiring manager | FastAPI, LangChain, Groq |
-| ⚽ **[World Cup Predictor](https://github.com/khanjafaralam-sys/world-cup-predictor)** | Estimates win chances and likely scores from team ratings | pandas, Elo, Poisson model |
+| | Project | What it does | Built with |
+|---|---|---|---|
+| 2 | 📉 **[BTC Market Maker](https://github.com/khanjafaralam-sys/hft-market-maker)** | My first version showed a $9,664 profit. I found the timing bug behind it, rebuilt the test on 90 million trades, and published the real answer: a loss | Python, Polars, scikit-learn |
+| 3 | 🦾 **[ArmPi Gemini Commander](https://github.com/khanjafaralam-sys/xarm_gemini)** | Type "move the red block to the left bin" and the code finds the block by camera, works out the arm movement, and picks and places it | Python, Gemini, computer vision, inverse kinematics |
+| 4 | 🧠 **[xArm Task Planner](https://github.com/khanjafaralam-sys/xarm-task-planner)** | Turns instructions into robot plans, rehearses each one, and checks the reach in a physics simulator before anything moves | Python, MuJoCo, OpenCV, Pydantic |
+| 5 | 🎬 **[Promo Finder](https://github.com/khanjafaralam-sys/kuku-promo-finder)** | Reads a drama screenplay and ranks the best 20 to 60 second clips to promote it | Python, Streamlit, optional LLM judge |
+| 6 | 🤝 **[Autonomous VC Firm](https://github.com/khanjafaralam-sys/autonomous-vc-firm)** | Seven AI agents research a startup pitch and give a yes or no. Plain code then flags any number they invented | CrewAI, Ollama, Streamlit |
+| 7 | 💼 **[AI Interview Simulator](https://github.com/khanjafaralam-sys/ai-interview-simulator)** | Reads a web page about a company, then interviews you in the style of its hiring manager | FastAPI, LangChain, Groq |
+| 8 | ⚽ **[World Cup Predictor](https://github.com/khanjafaralam-sys/world-cup-predictor)** | Estimates win chances and likely scores from team ratings | pandas, Elo, Poisson model |
+
+Projects 2, 4 and 6 were rebuilt with Claude Code as a coding partner. Each README says what was wrong before.
 
 ## Skills
 
 | Area | What I've used in these projects |
 |---|---|
-| **Quant research** | Backtesting, yield curves, PCA, Kalman filters, transaction costs, overfitting tests |
-| **AI applications** | Language model apps, structured outputs, model fallbacks, FastAPI, Streamlit |
-| **Robotics** | Camera calibration, colour detection, inverse kinematics, Raspberry Pi |
-| **Languages and data** | Python, C++, SQL, pandas, NumPy, Tableau |
+| **Quant research** | Backtesting, lookahead checks, yield curves, order flow, PCA, Kalman filters, transaction costs |
+| **AI applications** | LLM agents, structured outputs, evaluations, checks for invented facts, FastAPI, Streamlit |
+| **Robotics** | Camera calibration, marker and colour detection, inverse kinematics, MuJoCo, Raspberry Pi |
+| **Languages and data** | Python, C++, SQL, pandas, Polars, NumPy, Tableau |
 
 ## How I work
 
