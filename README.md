@@ -19,7 +19,9 @@ I'm a B.Tech Robotics and Automation student at Symbiosis Institute of Technolog
 - PCA and Kalman hedging, walk-forward testing and checks for overfitting
 - C++ order book simulator that compares three ways to execute the trade
 
-`Python` `C++` `NumPy` `pandas` · Built with Claude Code as a coding partner
+`Python` `C++` `NumPy` `pandas`
+
+Built with Claude Code as a coding partner.
 
 ## More projects
 
